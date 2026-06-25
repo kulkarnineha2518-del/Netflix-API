@@ -1,0 +1,6 @@
+{
+  "name": "CineStream",
+  "description": "A native high-performance entertainment streaming application with beautiful Material 3 design, offline watchlist caching, and landscape auto-rotation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
